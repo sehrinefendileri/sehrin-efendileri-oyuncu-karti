@@ -1,0 +1,537 @@
+/* ==========================================
+   TABLET GÖRÜNÜMÜ
+   850 PX VE ALTI
+========================================== */
+
+@media(max-width:850px){
+
+    .hero{
+        padding:30px 24px;
+        background-size:auto,auto,auto 125%,auto;
+        background-position:
+            center,
+            center,
+            right -75px center,
+            center;
+    }
+
+    .hero p{
+        max-width:55%;
+    }
+
+    /* RÜTBE VE ROZET REHBERİ */
+
+    #rules{
+        grid-template-columns:minmax(0,1fr);
+        gap:14px;
+        padding:18px;
+    }
+
+    .guide-summary{
+        padding:20px;
+        gap:14px;
+    }
+
+    .guide-title{
+        font-size:17px;
+    }
+
+    .guide-description{
+        font-size:14px;
+    }
+
+    .guide-group{
+        padding:17px;
+    }
+
+    .guide-row{
+        padding:12px 0;
+    }
+
+}
+
+
+/* ==========================================
+   KÜÇÜK TABLET VE MOBİL GÖRÜNÜM
+   760 PX VE ALTI
+========================================== */
+
+@media(max-width:760px){
+
+    /* OYUNCU SORGULAMA */
+
+    .has-card .hero{
+        display:block;
+        padding:16px;
+    }
+
+    .has-card form{
+        margin-top:12px;
+        max-width:none;
+    }
+
+    .has-card h1{
+        font-size:22px;
+    }
+
+
+    /* OYUNCU İSTATİSTİKLERİ */
+
+    .stats{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:8px;
+    }
+
+    .stats>div{
+        padding:12px;
+    }
+
+    .stats b{
+        font-size:23px;
+    }
+
+    .stats span{
+        font-size:13px;
+        gap:6px;
+    }
+
+
+    /* OYUNCU KARTI */
+
+    .identity{
+        background-size:auto,auto,auto 170%,auto;
+        background-position:
+            center,
+            center,
+            right -40px center,
+            center;
+        padding:16px;
+    }
+
+    .identity small{
+        font-size:10px;
+        letter-spacing:1px;
+    }
+
+    .details{
+        padding:0 15px 16px;
+    }
+
+
+    /* K/D VE RÜTBE İLERLEMESİ */
+
+    .score{
+        padding:14px;
+        gap:16px;
+    }
+
+    .progress .bar{
+        display:block;
+        font-size:13px;
+    }
+
+    .progress b{
+        display:block;
+        margin-bottom:4px;
+    }
+
+    .score strong{
+        display:block;
+        font-size:31px;
+        max-width:40%;
+    }
+
+
+    /* KART ALT BİLGİSİ */
+
+    footer{
+        font-size:10px;
+        letter-spacing:1px;
+    }
+
+
+    /* İŞLEM BUTONLARI */
+
+    .actions button{
+        flex:auto;
+    }
+
+}
+
+
+/* ==========================================
+   MOBİL GÖRÜNÜM
+   620 PX VE ALTI
+========================================== */
+
+@media(max-width:620px){
+
+    /* ÜST MENÜ */
+
+    header{
+        padding:12px 0;
+    }
+
+    .brand{
+        font-size:12px;
+        letter-spacing:.5px;
+        gap:6px;
+    }
+
+    #ip{
+        font-size:12px;
+        padding:6px;
+        gap:5px;
+    }
+
+
+    /* ANA SAYFA */
+
+    main{
+        padding:18px 0 42px;
+        gap:14px;
+    }
+
+
+    /* SORGULAMA ALANI */
+
+    .hero{
+        padding:24px 18px;
+        background:
+            linear-gradient(
+                0deg,
+                #141620 0%,
+                #141620 43%,
+                #14162075 80%,
+                #14162035
+            ),
+            url(../banner.jpg) center 38%/cover;
+    }
+
+    .eyebrow{
+        margin-top:92px;
+        color:white;
+        text-shadow:0 1px 4px black;
+    }
+
+    .eyebrow:before{
+        background:var(--red);
+    }
+
+    .hero p{
+        max-width:none;
+        font-size:14px;
+    }
+
+    form{
+        margin-top:18px;
+        max-width:none;
+    }
+
+    form button{
+        padding:0 12px;
+        font-size:14px;
+    }
+
+    form button svg{
+        display:none;
+    }
+
+    label{
+        padding:0 9px;
+        gap:6px;
+    }
+
+
+    /* SON ARAMALAR VE FAVORİLER */
+
+    .tabs{
+        gap:15px;
+        padding:0 15px;
+    }
+
+    .tabs button{
+        font-size:13px;
+        gap:6px;
+    }
+
+    #list{
+        padding:16px;
+    }
+
+
+    /* İNDİRME VE PAYLAŞIM BUTONLARI */
+
+    .actions button{
+        flex:1;
+        padding:10px;
+        min-width:42%;
+        font-size:13px;
+    }
+
+
+    /* RÜTBE VE ROZET REHBERİ */
+
+    .guide-summary{
+        padding:16px;
+        gap:12px;
+        align-items:center;
+    }
+
+    .guide-icon{
+        width:40px;
+        height:40px;
+        border-radius:11px;
+    }
+
+    .guide-icon svg{
+        width:22px;
+        height:22px;
+    }
+
+    .guide-heading{
+        gap:4px;
+    }
+
+    .guide-title{
+        font-size:16px;
+        line-height:1.35;
+    }
+
+    .guide-description{
+        font-size:13px;
+        line-height:1.5;
+    }
+
+    .guide-summary > svg:last-child{
+        width:18px;
+        height:18px;
+    }
+
+
+    /* REHBER İÇERİĞİ */
+
+    #rules{
+        grid-template-columns:minmax(0,1fr);
+        gap:12px;
+        padding:14px;
+    }
+
+    .guide-group{
+        padding:15px;
+        border-radius:12px;
+    }
+
+    .guide-group > strong{
+        font-size:15px;
+        padding-bottom:12px;
+        margin-bottom:5px;
+    }
+
+    .guide-group > strong::before{
+        width:3px;
+        height:16px;
+    }
+
+
+    /* RÜTBE VE ROZET SATIRLARI */
+
+    .guide-row{
+        gap:10px;
+        padding:12px 0;
+        font-size:13px;
+    }
+
+    .guide-row:last-child{
+        padding-bottom:3px;
+    }
+
+    .guide-name{
+        gap:7px;
+        font-size:13px;
+        line-height:1.4;
+        overflow-wrap:anywhere;
+    }
+
+    .guide-name svg{
+        width:19px;
+        height:19px;
+    }
+
+    .guide-row b{
+        font-size:12px;
+        padding:5px 8px;
+        border-radius:6px;
+        line-height:1.4;
+        max-width:52%;
+        overflow-wrap:anywhere;
+    }
+
+
+    /* HESAPLAMA BİLGİSİ */
+
+    .guide-note{
+        padding:13px 14px;
+        font-size:12px;
+        line-height:1.7;
+        border-radius:8px;
+    }
+
+    .guide-note::before{
+        font-size:13px;
+        margin-bottom:5px;
+    }
+
+
+    /* BİLDİRİM MESAJLARI */
+
+    #toast{
+        width:max-content;
+        max-width:90%;
+    }
+
+}
+
+
+/* ==========================================
+   KÜÇÜK TELEFONLAR
+   400 PX VE ALTI
+========================================== */
+
+@media(max-width:400px){
+
+    .guide-summary{
+        padding:14px;
+        gap:10px;
+    }
+
+    .guide-icon{
+        width:36px;
+        height:36px;
+        border-radius:10px;
+    }
+
+    .guide-icon svg{
+        width:20px;
+        height:20px;
+    }
+
+    .guide-title{
+        font-size:15px;
+    }
+
+    .guide-description{
+        font-size:12px;
+    }
+
+    #rules{
+        padding:11px;
+        gap:11px;
+    }
+
+    .guide-group{
+        padding:12px;
+    }
+
+    .guide-group > strong{
+        font-size:14px;
+    }
+
+    .guide-row{
+        gap:7px;
+        padding:11px 0;
+    }
+
+    .guide-name{
+        font-size:12px;
+        gap:6px;
+    }
+
+    .guide-name svg{
+        width:17px;
+        height:17px;
+    }
+
+    .guide-row b{
+        font-size:11px;
+        padding:5px 6px;
+    }
+
+    .guide-note{
+        font-size:12px;
+        padding:12px;
+    }
+
+}
+
+
+/* ==========================================
+   ÇOK KÜÇÜK TELEFONLAR
+   365 PX VE ALTI
+========================================== */
+
+@media(max-width:365px){
+
+    #ip span{
+        display:none;
+    }
+
+    form{
+        flex-wrap:wrap;
+    }
+
+    form label{
+        flex-basis:100%;
+    }
+
+    form button{
+        width:100%;
+    }
+
+    .tabs svg{
+        display:none;
+    }
+
+
+    /* RÜTBE VE ROZET REHBERİ */
+
+    .guide-summary{
+        padding:13px;
+        gap:9px;
+    }
+
+    .guide-icon{
+        width:32px;
+        height:32px;
+    }
+
+    .guide-icon svg{
+        width:18px;
+        height:18px;
+    }
+
+    .guide-title{
+        font-size:14px;
+    }
+
+    .guide-description{
+        font-size:12px;
+        line-height:1.5;
+    }
+
+    .guide-summary > svg:last-child{
+        width:16px;
+        height:16px;
+    }
+
+    .guide-row{
+        flex-wrap:wrap;
+        gap:7px;
+    }
+
+    .guide-row b{
+        max-width:100%;
+        margin-left:auto;
+    }
+
+}

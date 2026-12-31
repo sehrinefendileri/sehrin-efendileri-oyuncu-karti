@@ -1,0 +1,35 @@
+.has-card .hero{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:#151720;gap:16px}
+.has-card .hero p,.has-card .eyebrow{display:none}
+.has-card h1{font-size:28px;letter-spacing:-1px;margin:0}
+.has-card form{margin:0;flex:1}
+#search{scroll-margin-top:105px}
+.card{background:linear-gradient(120deg,#1e202b,#11131b);border-color:#40424f}
+.identity{padding:20px 30px 24px;background:linear-gradient(90deg,#181a24 12%,#181a24ea 40%,#14161e22 88%),linear-gradient(0deg,#181a24,transparent 60%),url(../banner.jpg) right 43%/58% auto no-repeat,#181a24}
+.card small,.stats span,.badges span{display:flex;align-items:center;gap:10px}
+.card small{color:#e1e2ea}
+.fav{padding:10px;border-radius:50%;background:#11131bdb}
+.fav[aria-pressed=true] svg{color:#ffd76e;fill:currentColor}
+h2{font-size:clamp(29px,4vw,44px);letter-spacing:-1px;margin:10px 0 7px;overflow-wrap:anywhere;line-height:1.15;text-shadow:0 2px 8px #000}
+.rank{color:var(--accent);font-weight:700;gap:7px;font-size:18px}
+.rank svg{width:25px;height:25px}
+.details{padding:0 30px 20px}
+.score{display:flex;align-items:center;gap:28px;background:#0e1018;border:1px solid #343644;padding:17px 22px;border-radius:14px}
+.score strong{display:flex;align-items:center;gap:12px;font-size:38px;line-height:1.1;letter-spacing:-1px;overflow-wrap:anywhere;max-width:45%}
+.score small{color:var(--soft)}
+.progress{flex:1;font-size:14px;color:var(--soft)}
+.progress b{color:white}
+.track{height:7px;background:#363642;margin-top:10px;border-radius:6px;overflow:hidden}
+.track div{height:100%;background:linear-gradient(90deg,#cb1739,#ff5067)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;color:#ced0db;font-size:15px;margin:16px 0}
+.stats>div{background:#ffffff05;border:1px solid #ffffff14;border-radius:12px;padding:16px}
+.stats svg{color:#ff6174}
+.stats b{display:block;font-size:28px;color:white;overflow-wrap:anywhere;margin-top:5px}
+.badges{flex-wrap:wrap;gap:8px;margin:16px 0}
+.badges span{font-size:14px;font-weight:bold;border:1px solid #8e4052;border-radius:9px;background:#401927;padding:7px 13px;gap:7px}
+.badges svg{color:#ff8b99}
+footer{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;color:var(--soft)}
+.actions{justify-content:center;flex-wrap:wrap;margin-top:15px}
+@media(prefers-reduced-motion:no-preference){
+  .card{animation:appear .28s ease-out}
+  @keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+}

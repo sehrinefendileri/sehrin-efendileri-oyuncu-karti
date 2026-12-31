@@ -1,0 +1,660 @@
+/* ==========================================
+   GENEL AYARLAR
+========================================== */
+
+*{
+    box-sizing:border-box;
+}
+
+:root{
+    color-scheme:dark;
+    --line:#30323e;
+    --soft:#b4b6c5;
+    --red:#ff525f;
+    --panel:#151720;
+}
+
+[hidden]{
+    display:none!important;
+}
+
+body{
+    position:relative;
+    isolation:isolate;
+    margin:0;
+    background:#090b10;
+    color:#fafafd;
+    font:16px/1.45 "Segoe UI",Arial,sans-serif;
+    min-height:100vh;
+}
+
+body:before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background:
+        radial-gradient(
+            ellipse at 20% 0%,
+            #4313234d,
+            transparent 52%
+        ),
+        linear-gradient(
+            #090b10de,
+            #090b10 96%
+        ),
+        url(../banner.jpg) center top/cover no-repeat;
+}
+
+.shell{
+    width:min(942px,92%);
+    margin:auto;
+}
+
+.bar,
+button,
+.brand,
+label,
+form,
+summary,
+.tabs,
+.actions,
+#list,
+.rank,
+.badges{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.bar{
+    justify-content:space-between;
+}
+
+
+/* ==========================================
+   ÜST MENÜ
+========================================== */
+
+header{
+    background:#0b0d13eb;
+    border-bottom:1px solid var(--line);
+    padding:17px 0;
+}
+
+.brand{
+    font-weight:900;
+    letter-spacing:1.4px;
+    text-decoration:none;
+    color:white;
+}
+
+
+/* ==========================================
+   BUTONLAR VE SİMGELER
+========================================== */
+
+button,
+input{
+    font:inherit;
+    color:inherit;
+}
+
+button,
+summary{
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+}
+
+button{
+    border:1px solid #393b46;
+    border-radius:10px;
+    min-height:44px;
+    padding:10px 16px;
+    background:#20222c;
+    justify-content:center;
+}
+
+button:hover,
+summary:hover{
+    background:#2d303c;
+}
+
+button:disabled{
+    cursor:wait;
+    opacity:.65;
+}
+
+svg{
+    stroke:currentColor;
+    stroke-width:1.8;
+    fill:none;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+    width:19px;
+    height:19px;
+    flex:none;
+}
+
+#ip{
+    font:14px monospace;
+    color:#dedee6;
+    background:transparent;
+}
+
+#ip:hover{
+    border-color:var(--red);
+}
+
+
+/* ==========================================
+   ANA SAYFA YERLEŞİMİ
+========================================== */
+
+main{
+    padding:32px 0 60px;
+    display:grid;
+    gap:18px;
+    grid-template-columns:minmax(0,1fr);
+}
+
+.hero,
+.panel,
+.card{
+    border:1px solid var(--line);
+    border-radius:19px;
+    overflow:hidden;
+    background:var(--panel);
+}
+
+
+/* ==========================================
+   OYUNCU SORGULAMA ALANI
+========================================== */
+
+.hero{
+    padding:44px 38px;
+    background:
+        linear-gradient(
+            90deg,
+            #171821 0%,
+            #171821 42%,
+            #171821db 53%,
+            #17182118 86%
+        ),
+        linear-gradient(
+            0deg,
+            #1a020dc9,
+            transparent 50%
+        ),
+        url(../banner.jpg) right 45%/53% auto no-repeat,
+        #171821;
+}
+
+.eyebrow,
+small,
+footer{
+    font-size:12px;
+    letter-spacing:1.6px;
+    font-weight:700;
+}
+
+.eyebrow{
+    color:#ff6873;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.eyebrow:before{
+    content:"";
+    width:26px;
+    height:3px;
+    background:currentColor;
+}
+
+h1{
+    font-size:clamp(38px,6vw,64px);
+    line-height:1.1;
+    margin:12px 0 8px;
+    letter-spacing:-2px;
+}
+
+p{
+    margin:0;
+    color:var(--soft);
+}
+
+form{
+    max-width:484px;
+    margin-top:28px;
+    gap:8px;
+}
+
+label{
+    background:#0c0d15;
+    border:1px solid #454653;
+    border-radius:10px;
+    flex:1;
+    min-width:0;
+    padding:0 15px;
+    color:var(--soft);
+}
+
+label:focus-within{
+    border-color:var(--red);
+}
+
+input{
+    width:100%;
+    min-width:0;
+    background:none;
+    outline:0;
+    border:none;
+    color:white;
+    height:50px;
+}
+
+input::placeholder{
+    color:#9fa0ae;
+}
+
+.primary{
+    background:#cd1836;
+    border-color:#f13850;
+    color:white;
+}
+
+.primary:hover{
+    background:#ed2443;
+}
+
+form button{
+    min-height:52px;
+    padding:0 21px;
+    font-size:16px;
+}
+
+
+/* ==========================================
+   YÜKLENME VE HATA MESAJLARI
+========================================== */
+
+.loading button{
+    font-size:0;
+    gap:0;
+}
+
+.loading svg{
+    display:none;
+}
+
+.loading button:after{
+    content:"Aranıyor…";
+    font-size:14px;
+}
+
+.error:not(:empty){
+    margin-top:12px;
+    color:#ff909b;
+}
+
+.error:empty{
+    display:none;
+}
+
+
+/* ==========================================
+   SON ARAMALAR VE FAVORİLER
+========================================== */
+
+.tabs{
+    padding:0 22px;
+    border-bottom:1px solid var(--line);
+    gap:24px;
+}
+
+.tabs button{
+    background:none;
+    color:var(--soft);
+    border:none;
+    border-radius:0;
+    border-bottom:2px solid transparent;
+    padding:17px 2px;
+}
+
+.tabs [aria-pressed=true]{
+    color:white;
+    border-color:var(--red);
+}
+
+.tabs [aria-pressed=true] svg{
+    color:var(--red);
+}
+
+#list{
+    padding:22px;
+    flex-wrap:wrap;
+    color:var(--soft);
+    font-size:14px;
+}
+
+#list button{
+    max-width:100%;
+    overflow-wrap:anywhere;
+}
+
+.clear{
+    border:0;
+    background:none;
+    margin-left:auto;
+}
+
+
+/* ==========================================
+   RÜTBE VE ROZET REHBERİ
+========================================== */
+
+#guide{
+    background:linear-gradient(
+        135deg,
+        #191b25,
+        #13151e
+    );
+    border:1px solid #343642;
+}
+
+
+/* REHBER BAŞLIĞI */
+
+.guide-summary{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:22px 24px;
+    list-style:none;
+    cursor:pointer;
+    transition:background .2s ease;
+}
+
+.guide-summary::-webkit-details-marker{
+    display:none;
+}
+
+.guide-summary::marker{
+    content:"";
+}
+
+.guide-summary:hover{
+    background:rgba(255,255,255,.035);
+}
+
+.guide-summary:focus-visible{
+    outline:2px solid var(--red);
+    outline-offset:-3px;
+}
+
+
+/* REHBER SİMGESİ */
+
+.guide-icon{
+    width:48px;
+    height:48px;
+    flex-shrink:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:13px;
+    background:rgba(255,82,95,.10);
+    border:1px solid rgba(255,82,95,.25);
+    color:#ff6373;
+}
+
+.guide-icon svg{
+    width:26px;
+    height:26px;
+}
+
+
+/* BAŞLIK VE AÇIKLAMA */
+
+.guide-heading{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    flex:1;
+    min-width:0;
+}
+
+.guide-title{
+    color:#ffffff;
+    font-size:18px;
+    font-weight:750;
+    line-height:1.3;
+    letter-spacing:.1px;
+}
+
+.guide-description{
+    color:#b8bac9;
+    font-size:14px;
+    font-weight:400;
+    line-height:1.5;
+}
+
+
+/* AÇMA VE KAPATMA OKU */
+
+.guide-summary > svg:last-child{
+    width:21px;
+    height:21px;
+    margin-left:auto;
+    color:#c5c7d3;
+    transition:transform .25s ease;
+}
+
+#guide[open] .guide-summary > svg:last-child{
+    transform:rotate(180deg);
+    color:var(--red);
+}
+
+#guide[open] .guide-summary{
+    border-bottom:1px solid var(--line);
+}
+
+
+/* ==========================================
+   REHBER İÇERİĞİ
+========================================== */
+
+#rules{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px;
+    padding:22px;
+}
+
+
+/* RÜTBE VE ROZET PANELLERİ */
+
+.guide-group{
+    min-width:0;
+    background:#10121b;
+    border:1px solid #303340;
+    border-radius:14px;
+    padding:18px;
+    overflow:hidden;
+}
+
+.guide-group > strong{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+    font-weight:750;
+    color:#ffffff;
+    margin-bottom:8px;
+    padding-bottom:14px;
+    border-bottom:1px solid #303340;
+}
+
+.guide-group > strong::before{
+    content:"";
+    display:block;
+    width:4px;
+    height:18px;
+    border-radius:4px;
+    background:var(--red);
+    flex-shrink:0;
+}
+
+
+/* RÜTBE VE ROZET SATIRLARI */
+
+.guide-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:13px 0;
+    margin:0;
+    border-bottom:1px solid rgba(255,255,255,.065);
+    font-size:14px;
+}
+
+.guide-row:last-child{
+    border-bottom:none;
+    padding-bottom:4px;
+}
+
+.guide-name{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    color:#e1e3ed;
+    font-weight:600;
+    min-width:0;
+}
+
+.guide-name svg{
+    width:21px;
+    height:21px;
+    flex-shrink:0;
+}
+
+
+/* KAZANMA KOŞULLARI */
+
+.guide-row b{
+    background:#1e202c;
+    border:1px solid #343746;
+    border-radius:7px;
+    padding:5px 9px;
+    color:#f0f1f7;
+    font-size:13px;
+    font-weight:600;
+    text-align:right;
+    line-height:1.4;
+    font-variant-numeric:tabular-nums;
+}
+
+
+/* ==========================================
+   RÜTBE RENKLERİ
+========================================== */
+
+/* ACEMİ */
+
+.guide-ranks .guide-row:nth-of-type(1) .guide-name svg{
+    color:#dae1ef;
+}
+
+/* YETENEKLİ */
+
+.guide-ranks .guide-row:nth-of-type(2) .guide-name svg{
+    color:#ffabb4;
+}
+
+/* USTA */
+
+.guide-ranks .guide-row:nth-of-type(3) .guide-name svg{
+    color:#ff6779;
+}
+
+/* EFSANE */
+
+.guide-ranks .guide-row:nth-of-type(4) .guide-name svg{
+    color:#ffd68c;
+}
+
+
+/* ==========================================
+   BAŞARI ROZETİ RENKLERİ
+========================================== */
+
+/* HS MAKİNESİ */
+
+.guide-badges .guide-row:nth-of-type(1) .guide-name svg{
+    color:#ff7181;
+}
+
+/* DURDURULAMAZ */
+
+.guide-badges .guide-row:nth-of-type(2) .guide-name svg{
+    color:#ffd078;
+}
+
+/* SAVAŞÇI */
+
+.guide-badges .guide-row:nth-of-type(3) .guide-name svg{
+    color:#aebfff;
+}
+
+
+/* ==========================================
+   REHBER BİLGİLENDİRME ALANI
+========================================== */
+
+.guide-note{
+    grid-column:1/-1;
+    display:block;
+    padding:15px 18px;
+    background:rgba(255,255,255,.025);
+    border:1px solid #303340;
+    border-left:3px solid #d52b46;
+    border-radius:9px;
+    color:#bfc2d2;
+    font-size:13px;
+    font-weight:400;
+    line-height:1.75;
+    letter-spacing:0;
+}
+
+.guide-note::before{
+    content:"Hesaplama bilgisi";
+    display:block;
+    margin-bottom:5px;
+    color:#f0f1f6;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.1px;
+}
+
+
+/* ==========================================
+   BİLDİRİM MESAJLARI
+========================================== */
+
+#toast:not(:empty){
+    position:fixed;
+    bottom:24px;
+    left:50%;
+    transform:translateX(-50%);
+    background:white;
+    color:#141620;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:600;
+    box-shadow:0 6px 36px #0008;
+    z-index:2;
+}
